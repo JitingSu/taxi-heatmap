@@ -1,0 +1,5 @@
+variant,round,offered_rps,duration_s,preallocated_vus,expected_requests,accounted_requests,extra_scheduled_requests,attempted_requests,successful_requests,started_failures,dropped_iterations,other_unstarted_requests,failure_rate,successful_rps,p95_ms,p95_1h_ms,p95_24h_ms,successful_1h,successful_24h,mean_sql_calls,p95_sql_ms,p95_pool_wait_ms,passes_slo,raw_summary
+A,1,80,15,240,1200,1200,0,1200,1200,0,0,0,0.0,80.0,223.0999999999999,135.8499999999999,275,964,236,12,210.28089999999997,36.41414999999999,False,raw/r01-80rps-A.json
+D,1,80,15,240,1200,1201,1,1201,1201,0,0,0,0.0,80.06666666666666,14,10,18,964,237,1,8.197,0.196,True,raw/r01-80rps-D.json
+D,1,320,15,960,4800,4800,0,4800,3578,1222,0,0,0.25458333333333333,238.53333333333333,246,246,245,2842,736,1,20.288999999999966,1.8047999999999955,False,raw/r01-320rps-D.json
+A,1,320,15,960,4800,4801,1,4801,1042,3759,0,0,0.782961882941054,69.46666666666667,659.9499999999999,608,781.5999999999998,849,193,12,262.03815,444.21585,False,raw/r01-320rps-A.json

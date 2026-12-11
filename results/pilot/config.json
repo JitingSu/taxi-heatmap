@@ -1,0 +1,27 @@
+{
+  "rates": [
+    5,
+    20,
+    80,
+    320
+  ],
+  "variants": [
+    "A",
+    "B",
+    "C",
+    "D"
+  ],
+  "rounds": 1,
+  "warmup": 5,
+  "duration": 15,
+  "timeout": 2,
+  "vus": null,
+  "p95_ms": 200,
+  "max_failure": 0.01,
+  "base_url": "http://127.0.0.1:45715",
+  "workload": "workload.json",
+  "out": "results/pilot",
+  "raw_events": false,
+  "workload_sha256": "27df45b487e661ca62316a1cd20dabf22b3c9e54de3feac79e4a044008fe2221",
+  "k6_version": "k6 v1.5.0 (commit/7961cefa12, go1.25.5, linux/amd64)"
+}

@@ -1,0 +1,38 @@
+{
+  "sources": {
+    "parquet": {
+      "file": "yellow_tripdata_2024-01.parquet",
+      "sha256": "c4d59da7bbc8abaeeeb1727947ee93d9891a71acb42854bd80db1571b2030510"
+    },
+    "zones_csv": {
+      "file": "taxi_zone_lookup.csv",
+      "sha256": "1a99e105092230f8620f301edcca7f80d3080642ff404d28ed957d3fa222c8ed"
+    }
+  },
+  "coverage": {
+    "start": "2024-01-01T00:00:00",
+    "end_exclusive": "2024-02-01T00:00:00"
+  },
+  "time_interpretation": "NYC local time without time zone",
+  "accepted_boroughs": [
+    "Bronx",
+    "Brooklyn",
+    "Manhattan",
+    "Queens",
+    "Staten Island"
+  ],
+  "preserved_duplicate_records": true,
+  "rows": {
+    "source_rows": 2964624,
+    "dropped_missing_or_out_of_month_pickup": 18,
+    "dropped_missing_or_non_nyc_zone_after_time_filter": 12313,
+    "loaded_rows_per_table": 2952293
+  },
+  "workload": {
+    "requests": 1000,
+    "seed": 42,
+    "short_window_share": 0.8,
+    "borough_sampling": "90% observed trip shares and 10% uniform",
+    "zones_per_request": 12
+  }
+}

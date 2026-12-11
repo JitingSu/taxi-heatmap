@@ -1,0 +1,5 @@
+variant,highest_tested_offered_rps,highest_passing_offered_rps,median_successful_rps_at_highest_passing_rate
+A,320,80,80.03333333333333
+B,320,320,320.0
+C,320,160,160.03333333333333
+D,320,320,319.76666666666665
