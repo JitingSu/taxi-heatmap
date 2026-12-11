@@ -25,7 +25,7 @@ NYC TLC 的 [Next Fare](https://www.nyc.gov/site/tlc/about/next-fare.page) 提�
 将一次看板刷新定义为一次 HTTP 请求。请求给出起始时刻 $s$、结束时刻 $e$ 和 12 个互异区域 $Z$，响应按输入顺序返回各区域在半开区间 $[s,e)$ 内的上车记录数。对区域 $z$，其语义为
 
 $$
-c(z;s,e)=\sum_{i=1}^{N}\mathbf{1}\{z_i=z\}\,\mathbf{1}\{s\le t_i<e\}.
+c(z;s,e)=\sum_{i=1}^{N}\mathbf{1}\lbrace z_i=z \rbrace \cdot \mathbf{1}\lbrace s \le t_i \lt e \rbrace.
 $$
 
 清洗后保留的每条上车记录都算一次，重复记录也计入。某个区域在指定时段内没有上车记录，就返回 0。数据库返回结果的顺序可能不同，接口统一按请求中的区域顺序返回各区域的计数。正式压测期间，四组方案都只读取同一批固定的历史行程数据。
