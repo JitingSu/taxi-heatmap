@@ -1,3 +1,0 @@
-variant,round,offered_rps,duration_s,preallocated_vus,expected_requests,attempted_requests,successful_requests,started_failures,dropped_iterations,other_unstarted_requests,failure_rate,successful_rps,p95_ms,p95_1h_ms,p95_24h_ms,successful_1h,successful_24h,mean_sql_calls,p95_sql_ms,p95_pool_wait_ms,passes_slo,raw_summary
-A,1,5,15,15,75,75,75,0,0,0,0.0,5.0,113.19999999999999,83,149.1,68,7,12,109.75249999999998,0.096,True,raw/r01-5rps-A.json
-B,1,5,15,15,75,75,75,0,0,0,0.0,5.0,69.3,12,76.4,68,7,1,65.16059999999999,0.10529999999999999,True,raw/r01-5rps-B.json

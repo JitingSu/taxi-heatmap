@@ -2,7 +2,7 @@
 
 华东师范大学《系统优化》课程项目二。使用 NYC TLC 2024 年 1 月黄色出租车行程构建 12 区域热度查询，在同一台 Linux 服务器上比较两项优化及其组合。应用层将逐区域 SQL 改为单次批量查询。数据库层在独立单列索引的基础上增加区域与上车时间的联合索引。
 
-[完整实验报告](docs/实验报告.md) · [环境与配置](docs/实验环境.md) · [实验数据索引](results/README.md)
+[完整实验报告](docs/实验报告.md) · [实验数据索引](results/README.md)
 
 ## 正式结果
 
@@ -44,5 +44,3 @@ bash scripts/reproduce.sh
 | [scripts/reproduce.sh](scripts/reproduce.sh)、[fetch.sh](fetch.sh)、[db.sh](db.sh) | 完整复现入口、数据下载、独立数据库实例 |
 | [workload.json](workload.json)、[data_manifest.json](data_manifest.json) | 冻结请求和输入哈希 |
 | [results/formal-bounded/](results/formal-bounded/) | 正式配置、逐轮记录、统计表及 48 组原始事件 |
-
-借助 ChatGPT Codex 讨论实验设计、起草代码与复现脚本并整理报告。实验者实际在服务器执行测量，归档中的原始数据来自服务器运行。运行复现脚本无需模型或形式化求解器。详细范围见[报告第 8.4 节](docs/实验报告.md#84-实验文件归档)。

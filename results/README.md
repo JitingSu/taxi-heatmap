@@ -15,17 +15,6 @@
 | [correctness-bounded.json](correctness-bounded.json) | 28 项查询正确性检查 |
 | [diagnosis.json](diagnosis.json) | 代表性 SQL 的执行计划、缓冲区指标和索引大小 |
 
-## 试跑及故障记录
-
-[pilot/](pilot/)、[pilot-v2/](pilot-v2/) 和 [stability-check/](stability-check/) 保存试跑或稳定性验证证据。[formal/](formal/) 保存早期故障批次的配置、全部 60 项逐轮结果和 k6 汇总、以及以下诊断样本的原始事件。原机器下载副本保留该批次的完整原始日志与事件。
-
-- 第一轮 C、160 请求/秒出现成功响应和超时并存。
-- 第一轮 C、D、A、240 请求/秒均无成功响应。
-- 第一轮 D、320 请求/秒短暂恢复，随后的 A、320 请求/秒再次失效。
-- 第二轮 B、80 请求/秒仍无成功响应。
-
-发布归档对各批次 `config.json` 中的 `workload` 和 `out` 使用项目相对路径。其余字段、统计表、工作负载与保留的原始事件沿用服务器记录。
-
 ## 输入数据
 
 运行 [fetch.sh](../fetch.sh) 可恢复 NYC TLC 黄色出租车 2024 年 1 月 Parquet 与区划 CSV。 [data_manifest.json](../data_manifest.json) 保存两份输入的 SHA-256、清洗行数及负载生成参数。Git 归档保留由这些输入产生的冻结负载、原始测量数据和汇总。 [TLC Trip Record Data](https://www.nyc.gov/site/tlc/about/tlc-trip-record-data.page)
